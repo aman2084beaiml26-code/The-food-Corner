@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickBite — Restaurant Listing</title>
+  <link rel="stylesheet" href="39.css" />
+</head>
+<body>
+
+  <!-- Step 1: Header & Navigation -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo">Quick<span>Bite</span></a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="btn btn-login">Login</button>
+    </div>
+  </header>
+
+  <main>
+   
+    <section id="home" class="promo-banner">
+      <div class="banner-content">
+        <h1 class="banner-heading">Discover the Best Restaurants Near You</h1>
+        <p class="banner-subtitle">
+          Order fresh, hot meals from top-rated local kitchens delivered straight to your doorstep in minutes.
+        </p>
+        <a href="#restaurants" class="btn btn-primary">Explore Restaurants</a>
+      </div>
+    </section>
+
+    <!-- Step 3: Restaurant Listing Grid -->
+    <section id="restaurants" class="restaurants-section">
+      <div class="section-wrapper">
+        <h2 class="section-heading">Popular Restaurants Near You</h2>
+
+        <div class="restaurant-grid">
+          
+          <article class="restaurant-card">
+            <div class="card-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+                alt="Royal Spice Kitchen Indian thali and curries"
+              />
+              <span class="offer-badge">20% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="restaurant-name">Royal Spice Kitchen</h3>
+                <span class="rating-badge">&#9733; 4.8</span>
+              </div>
+              <p class="food-category">North Indian &bull; Mughlai &bull; Tandoor</p>
+              <div class="card-meta">
+                <span>&#128337; 25–30 mins</span>
+                <span>Min. Order: &#8377;199</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="restaurant-card">
+            <div class="card-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80"
+                alt="Dragon Wok Express dumplings and noodles"
+              />
+              <span class="offer-badge">Free Delivery</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="restaurant-name">Dragon Wok Express</h3>
+                <span class="rating-badge">&#9733; 4.5</span>
+              </div>
+              <p class="food-category">Chinese &bull; Asian &bull; Dim Sum</p>
+              <div class="card-meta">
+                <span>&#128337; 30–35 mins</span>
+                <span>Min. Order: &#8377;249</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="restaurant-card">
+            <div class="card-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+                alt="La Piazza Woodfired wood-fired margherita pizza"
+              />
+              <span class="offer-badge">Flat &#8377;120 OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="restaurant-name">La Piazza Woodfired</h3>
+                <span class="rating-badge">&#9733; 4.7</span>
+              </div>
+              <p class="food-category">Italian &bull; Neapolitan Pizza &bull; Pasta</p>
+              <div class="card-meta">
+                <span>&#128337; 35–40 mins</span>
+                <span>Min. Order: &#8377;299</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="restaurant-card">
+            <div class="card-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+                alt="BurgerCraft Co gourmet cheeseburger and fries"
+              />
+              <span class="offer-badge">Buy 1 Get 1</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="restaurant-name">BurgerCraft Co.</h3>
+                <span class="rating-badge">&#9733; 4.4</span>
+              </div>
+              <p class="food-category">Fast Food &bull; Smash Burgers &bull; Shakes</p>
+              <div class="card-meta">
+                <span>&#128337; 20–25 mins</span>
+                <span>Min. Order: &#8377;149</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="restaurant-card">
+            <div class="card-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80"
+                alt="Dosa Plaza Heritage crispy masala dosa with chutneys"
+              />
+              <span class="offer-badge">15% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="restaurant-name">Dosa Plaza Heritage</h3>
+                <span class="rating-badge">&#9733; 4.6</span>
+              </div>
+              <p class="food-category">South Indian &bull; Filter Coffee &bull; Tiffin</p>
+              <div class="card-meta">
+                <span>&#128337; 20–30 mins</span>
+                <span>Min. Order: &#8377;129</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="restaurant-card">
+            <div class="card-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80"
+                alt="GreenBowl & Co healthy grain and avocado salad bowl"
+              />
+              <span class="offer-badge">Free Delivery</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="restaurant-name">GreenBowl &amp; Co.</h3>
+                <span class="rating-badge">&#9733; 4.9</span>
+              </div>
+              <p class="food-category">Healthy &bull; Salads &bull; Smoothie Bowls</p>
+              <div class="card-meta">
+                <span>&#128337; 25–30 mins</span>
+                <span>Min. Order: &#8377;220</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <p>&copy; 2026 QuickBite Food Delivery. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
